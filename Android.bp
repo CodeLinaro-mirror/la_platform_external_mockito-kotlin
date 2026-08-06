@@ -53,7 +53,7 @@ java_library {
         "kotlinx_coroutines",
     ],
 
-    sdk_version: "module_current",
+    sdk_version: "core_current",
 
     host_supported: true,
 }
@@ -70,7 +70,7 @@ java_library_static {
         "kotlinx_coroutines",
     ],
 
-    sdk_version: "module_current",
+    sdk_version: "core_current",
 
     host_supported: true,
 }
